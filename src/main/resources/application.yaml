@@ -2,8 +2,8 @@ spring:
   mail:
     host: smtp.gmail.com
     port: 587
-    username:
-    password:
+    username: 'icsdevtec@gmail.com'
+    password: 'opee tbdi tecl tsqc'
     protocol: smtp
     properties:
       mail:
@@ -23,8 +23,8 @@ spring:
 
 envio:
   email:
-   remetente:
-   nomeRemetente:
+   remetente: 'icsdevtec@gmail.com'
+   nomeRemetente: 'Isaias Costa'
 
 server:
   port: 8081
